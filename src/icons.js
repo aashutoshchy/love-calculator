@@ -1,0 +1,16 @@
+// Emojis that are part of a sentence live in src/config.js; the 5 reaction choices are there too.
+export const icons = {
+  intro: "💗", // big bobbing heart on the first screen
+  introImage: "/images/intro-hero.png",
+  names: "💞", // heart above the name fields
+  namesImage: "/images/names-hero.jpg",
+  namesImage2: "/images/names-hero-2.jpg",
+  yourNameField: "💗", // inside "Your name"
+  yourNameFieldImage: "/images/your-name-avatar.jpg",
+  myNameField: "💙", // inside "My name"
+  myNameFieldImage: "/images/my-name-avatar.jpg",
+  finalHeart: "💖", // pulsing heart on the last screen
+  envelope: "❤️", // heart on the envelope flap
+  // Slowly floating background icons (add or remove as many as you like)
+  floating: ["💗", "🥲", "🤧", "😒", "🤍", "🫡", "🩵", "🌿"],
+};

@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from "framer-motion";
+import { icons } from "../icons";
 
-const ICONS = ["💗", "✨", "⭐", "💖", "🤍", "💫", "🩵", "🌿"];
+const ICONS = icons.floating;
 
 // ~15 randomized floaters, generated once so they don't reshuffle on re-render
 const ITEMS = Array.from({ length: 15 }, (_, i) => ({

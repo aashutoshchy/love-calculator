@@ -35,14 +35,14 @@ export default function App() {
   return (
     // reducedMotion="user" disables transform animations for people who ask for it
     <MotionConfig reducedMotion="user">
-      <div className="bg-drift relative min-h-[100dvh] w-full overflow-x-hidden">
+      <div className="c-page relative min-h-[100dvh] w-full overflow-x-hidden">
         <FloatingBackground />
 
         <main className="relative z-10 mx-auto flex min-h-[100dvh] w-full max-w-md items-center px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-[max(2rem,env(safe-area-inset-top))]">
           <AnimatePresence mode="wait">
             <motion.div
               key={screen}
-              className="glass w-full rounded-3xl p-6 shadow-soft"
+              className="w-full rounded-3xl c-card p-6"
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -24 }}
@@ -64,7 +64,7 @@ export default function App() {
           <AnimatePresence>
             {egg && (
               <motion.div
-                className="glass rounded-full px-5 py-3 font-accent text-sm text-navy shadow-soft"
+                className="rounded-full c-pill px-5 py-3 font-accent text-sm c-ink"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: -30 }}
                 exit={{ opacity: 0, y: -60 }}

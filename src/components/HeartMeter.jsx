@@ -20,16 +20,12 @@ export default function HeartMeter({ value = 0, label, glitch = false, pulse = f
     >
       <svg viewBox="0 0 100 90" className="h-full w-full drop-shadow-lg">
         <defs>
-          <linearGradient id="hm-fill" x1="0" y1="1" x2="0" y2="0">
-            <stop offset="0" stopColor="#F7A8C0" />
-            <stop offset="1" stopColor="#FFD1DC" />
-          </linearGradient>
           <clipPath id="hm-clip"><rect x="0" y={y} width="100" height="90" /></clipPath>
         </defs>
-        <path d={HEART} fill="rgba(255,255,255,0.65)" stroke="#fff" strokeWidth="1.5" />
-        <path d={HEART} fill="url(#hm-fill)" clipPath="url(#hm-clip)" />
+        <path d={HEART} className="c-heart-base" />
+        <path d={HEART} className="c-heart-fill" clipPath="url(#hm-clip)" />
       </svg>
-      <span className="absolute inset-0 flex items-center justify-center pb-3 font-heading text-4xl font-extrabold text-navy">
+      <span className="absolute inset-0 flex items-center justify-center pb-3 font-heading text-4xl font-extrabold c-ink">
         {label ?? `${Math.round(value)}%`}
       </span>
     </motion.button>

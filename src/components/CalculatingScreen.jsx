@@ -46,12 +46,12 @@ export default function CalculatingScreen({ herName, onDone, onHeart }) {
                     initial={{ scale: 0 }}
                     animate={{ scale: 1 }}
                     transition={{ type: "spring", stiffness: 400, damping: 12 }}
-                    className="flex h-5 w-5 items-center justify-center rounded-full bg-mint-deep text-xs text-white"
+                    className="flex h-5 w-5 items-center justify-center rounded-full c-check text-xs"
                   >
                     ✓
                   </motion.span>
                 ) : (
-                  <span className="h-5 w-5 animate-spin rounded-full border-2 border-babyblue-deep border-t-transparent motion-reduce:animate-none" />
+                  <span className="h-5 w-5 animate-spin rounded-full border-2 c-spinner border-t-transparent motion-reduce:animate-none" />
                 )}
               </span>
               <span>{f.replaceAll("{HER_NAME}", herName)}</span>

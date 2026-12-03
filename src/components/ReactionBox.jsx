@@ -26,7 +26,7 @@ export default function ReactionBox({ herName }) {
   }
 
   return (
-    <div className="w-full rounded-3xl border border-white bg-white/70 p-4">
+    <div className="w-full rounded-3xl c-box-blue p-4">
       <p className="mb-3 font-heading text-lg font-bold">{text.reactPrompt}</p>
       <div className="mb-3 flex justify-center gap-1.5">
         {reactionEmojis.map((e) => (
@@ -35,7 +35,7 @@ export default function ReactionBox({ herName }) {
             type="button"
             aria-pressed={emoji === e}
             onClick={() => setEmoji(e)}
-            className={`h-12 w-12 rounded-full text-2xl transition ${emoji === e ? "scale-110 bg-babypink ring-4 ring-babypink-deep/70" : "bg-white"}`}
+            className={`h-12 w-12 rounded-full text-2xl transition ${emoji === e ? "scale-110 c-emoji-on" : "c-emoji"}`}
           >
             {e}
           </button>
@@ -47,7 +47,7 @@ export default function ReactionBox({ herName }) {
         maxLength={280}
         rows={3}
         placeholder={text.notePlaceholder}
-        className="mb-3 w-full resize-none rounded-2xl border border-white bg-white/80 p-3 text-base font-semibold text-navy outline-none placeholder:text-navy/40 focus:ring-4 focus:ring-babypink-deep/70"
+        className="mb-3 w-full resize-none rounded-2xl c-textarea p-3 text-base font-semibold c-ink outline-none"
       />
       <PillButton onClick={submit} disabled={!emoji || status === "sending"}>
         {status === "sending" ? text.sending : text.send}
