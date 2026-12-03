@@ -9,7 +9,7 @@ const ROW =
   "flex min-h-[56px] items-center gap-3 rounded-3xl px-4 transition-colors";
 
 // Only these names can continue (keep them in lowercase)
-const ALLOWED_NAMES = ["anuja", "anuja chy", "anuja chaudhary"];
+const ALLOWED_NAMES = ["anuja", "anuja chy", "anuja chaudhary", "ha ha ha"];
 
 // "  AnuJa   CHY  " -> "anuja chy"
 const normalizeName = (name) => name.trim().toLowerCase().replace(/\s+/g, " ");

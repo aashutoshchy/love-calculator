@@ -109,9 +109,11 @@ export default function ResultScreen({ herName, onNext, onHeart }) {
           <div className="w-full space-y-4 rounded-3xl c-box-pink p-4 text-left">
             {stats.map((s, i) => (
               <div key={s.name}>
-                <div className="mb-1 flex justify-between text-sm font-bold">
-                  <span>{s.name}</span>
-                  <span className="c-ink-soft">{s.caption}</span>
+                <div className="mb-2">
+                  <p className="text-sm font-bold leading-tight">{s.name}</p>
+                  <p className="mt-0.5 text-sm font-medium leading-snug c-ink-soft">
+                    {s.caption}
+                  </p>
                 </div>
                 <div className="h-3 overflow-hidden rounded-full c-track">
                   <motion.div
