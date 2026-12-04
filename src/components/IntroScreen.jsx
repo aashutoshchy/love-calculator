@@ -21,12 +21,20 @@ export default function IntroScreen({ onNext, onHeart }) {
         transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
       >
         {showImage ? (
-          <img src={icons.introImage} alt="" draggable={false} onError={() => setBroken(true)} className="h-36 w-36 object-contain" />
+          <img
+            src={icons.introImage}
+            alt=""
+            draggable={false}
+            onError={() => setBroken(true)}
+            className="h-36 w-36 object-contain"
+          />
         ) : (
           icons.intro
         )}
       </motion.button>
-      <h1 className="font-heading text-4xl font-extrabold leading-tight">{text.title}</h1>
+      <h1 className="font-heading text-4xl font-extrabold leading-tight">
+        {text.title}
+      </h1>
       <p className="text-lg font-semibold c-ink-soft">{text.subtitle}</p>
       <PillButton onClick={onNext}>{text.start}</PillButton>
     </div>

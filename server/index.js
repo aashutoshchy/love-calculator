@@ -7,6 +7,20 @@ import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { MongoClient } from "mongodb";
 
+const nepalTime = (d = new Date()) =>
+  new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kathmandu",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hourCycle: "h23",
+  })
+    .format(d)
+    .replace(",", "");
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = process.env.PORT || 3001;
 const ADMIN_KEY = process.env.ADMIN_KEY || ""; // empty = /admin is disabled
@@ -58,6 +72,7 @@ app.post("/api/reactions", async (req, res) => {
       emoji,
       note: String(note).slice(0, 280),
       createdAt: new Date(),
+      sentAtNepal: nepalTime(),
     });
     res.json({ ok: true });
   } catch (e) {

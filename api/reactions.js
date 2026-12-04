@@ -1,4 +1,4 @@
-import { getReactions } from "./_db.js";
+import { getReactions, nepalTime } from "./_db.js";
 
 export default async function handler(req, res) {
   if (req.method !== "POST")
@@ -13,6 +13,7 @@ export default async function handler(req, res) {
       emoji,
       note: String(note).slice(0, 280),
       createdAt: new Date(),
+      sentAtNepal: nepalTime(),
     });
     res.status(200).json({ ok: true });
   } catch (e) {

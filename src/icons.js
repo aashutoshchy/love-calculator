@@ -3,7 +3,7 @@ export const icons = {
   intro: "💗", // big bobbing heart on the first screen
   introImage: "/images/intro-hero.png",
   names: "💞", // heart above the name fields
-  namesImage: "/images/test-image.jpg",
+  namesImage: "/images/names-hero.jpg",
   namesImage2: "/images/names-hero-2.jpg",
   yourNameField: "💗", // inside "Your name"
   yourNameFieldImage: "/images/your-name-avatar.jpg",

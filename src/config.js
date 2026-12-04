@@ -199,13 +199,13 @@ export const text = {
   namePlaceholder: "Type your name...",
   lockNote: "dossar ke naam naai, tu apan naam",
   emptyError: "khaali nai chhor na pleaseeee 🥺",
-  wrongNameError: "Nahhh, Thats not your name, don't lie",
+  wrongNameError: "Nahhh, Thats not your name, jhut pakair lelyau na 🙂‍↔️",
   calculate: "Calculate",
   errorPopup:
     "⚠️ ERROR: Too many 'ehhh' detected. Developer has officially lost patience. 😭",
   // {HER_NAME} and {YOUR_NAME} are swapped in automatically
-  resultHeading: "{HER_NAME} + {YOUR_NAME} = 167% 💞",
-  seeMore: "See what the calculator says 👀",
+  resultHeading: "{HER_NAME} + {YOUR_NAME} = 167% muheeehee 🙂‍↔️",
+  seeMore: "See what the calculator says",
   recalculate: "Ek Choti Aur?",
   // Changes each time she recalculates (the last one repeats)
   hints: [
